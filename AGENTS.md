@@ -6,6 +6,7 @@ addresses are in the private repo only.
 | Path | What |
 |---|---|
 | `README.md` | Front page |
+| `.github/workflows/gitleaks.yml` | Secret scan of the full history on every push and pull request; false positives go in `.gitleaksignore` |
 | `docs/walkthrough.md` | The build approach from zero, checks after each step |
 | `docs/parts.md` | Hardware and models. No prices |
 | `docs/wiki/` | Six-page wiki (handbook standard) |
