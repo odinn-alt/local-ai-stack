@@ -73,3 +73,7 @@ The real config, scripts and addresses are kept private on purpose: this repo sh
 not a map of the live setup.
 
 Built by Odinn W. McLoughlin with Claude (most scripts were written in Claude Code sessions).
+
+## License
+
+Code, scripts and config: [MIT](LICENSE). Written docs: [CC BY 4.0](LICENSE-docs).
